@@ -1,0 +1,30 @@
+# Competition data: downloaded from Kaggle, too large for GitHub, and not ours to publish.
+# The README says where it goes.
+data/
+
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Downloaded model weights
+weights/
+
+# Everything the scripts generate (folds, reports, predictions, submissions) can be
+# re-created in minutes, so it stays out of Git ...
+outputs/*
+# ... except the detector's saved boxes. They take hours of GPU time to make, so they
+# are kept, which lets anyone reproduce the results quickly.
+!outputs/detections/
+outputs/detections/_trial/
+runs/
+*.pt
+*.pth
+
+# Logs written by the setup and training scripts
+logs/
+
+# The upload bundle for Colab. It holds the competition's CSV files, so it stays out of Git.
+colab_bundle.zip

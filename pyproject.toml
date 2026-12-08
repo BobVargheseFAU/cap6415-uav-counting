@@ -1,0 +1,16 @@
+# Tells pip that the "uavcount" folder is this project's own Python package.
+# setup_env.cmd installs it in "editable" mode, which means the scripts can
+# write "from uavcount import ..." and always get the current code.
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uavcount"
+version = "0.1.0"
+description = "Counting vehicles and people in drone images (CAP6415 competition)"
+requires-python = ">=3.11"
+
+[tool.setuptools]
+packages = ["uavcount"]

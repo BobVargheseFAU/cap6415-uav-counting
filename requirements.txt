@@ -1,0 +1,12 @@
+# Packages this project needs in addition to PyTorch.
+# PyTorch itself is installed by setup_env.cmd, because its GPU build
+# comes from PyTorch's own package index, not the standard one.
+pandas>=2.2
+
+# Ultralytics: the library that provides the YOLO26 object detector used in
+# scripts/detect.py. Its licence is AGPL-3.0 (open source).
+ultralytics>=8.4.216
+
+# scikit-learn: classic machine-learning models. scripts/count.py uses its
+# gradient-boosting model to turn detector boxes into counts.
+scikit-learn>=1.6
