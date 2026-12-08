@@ -156,3 +156,4 @@ scikit-learn (BSD-3-Clause), pandas (BSD-3-Clause), NumPy (BSD-3-Clause), Pillow
 ## AI use
 
 This solution was developed with Claude (Anthropic's AI assistant, model Claude Fable 5.2). 
+Colab noteboook was created with input from Gemini.
