@@ -155,6 +155,4 @@ scikit-learn (BSD-3-Clause), pandas (BSD-3-Clause), NumPy (BSD-3-Clause), Pillow
 
 ## AI use
 
-This solution was developed with Claude (Anthropic's AI assistant, model Claude Fable 5.2). Claude
-designed the pipeline and wrote the code, the notebook's explanations and this README. The author
-set up the environment, ran every step and made the submissions.
+This solution was developed with Claude (Anthropic's AI assistant, model Claude Fable 5.2). 
